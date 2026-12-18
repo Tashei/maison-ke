@@ -322,7 +322,7 @@ export const ProductDetailPage: React.FC = () => {
                 >
                   <div className="aspect-[4/3] bg-[var(--parchment)] overflow-hidden mb-1.5 flex items-center justify-center">
                     {viewIdx === 3 ? (
-                      <span className="text-[10px] text-center px-1 text-[var(--ink-muted)] font-medium">
+                      <span className="text-[10px] leading-tight text-center px-1 text-[var(--ink-muted)] font-medium">
                         Construction Spec
                       </span>
                     ) : (

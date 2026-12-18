@@ -370,7 +370,7 @@ export const ProjectInsightsPage: React.FC = () => {
           </p>
 
           <div
-            className="mt-8 flex overflow-x-auto gap-1"
+            className="mt-8 flex flex-wrap gap-1"
             role="tablist"
             aria-label="Project Insights sections"
           >

@@ -73,7 +73,7 @@ export const HomePage: React.FC = () => {
         <img
           src="/images/hero-wedding.jpg"
           alt="Bride and groom dressed in contemporary ivory and crimson wedding couture"
-          className="absolute inset-0 w-full h-full object-cover object-[50%_22%] sm:object-center"
+          className="absolute inset-0 w-full h-full object-cover object-[68%_top] md:object-center"
         />
         <div
           aria-hidden="true"
