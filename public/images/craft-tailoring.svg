@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Bespoke Tailoring and Structured Lapel Atelier Plate">
+  <defs>
+    <linearGradient id="bg-craft1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </linearGradient>
+    <pattern id="canvas-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E2D8C5" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg-craft1)"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#D6CBB8" stroke-width="1"/>
+  <rect x="34" y="34" width="732" height="532" fill="none" stroke="#AA8552" stroke-width="0.75" opacity="0.65"/>
+  <path d="M24 44 L44 44 M44 24 L44 44 M756 44 L776 44 M756 24 L756 44 M24 556 L44 556 M44 556 L44 576 M756 556 L776 556 M756 556 L756 576" stroke="#AA8552" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="58" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3.5" fill="#6E6558">HOUSE CRAFTSMANSHIP · PLATE I</text>
+  <text x="742" y="68" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3" fill="#AA8552">BESPOKE TAILORING</text>
+  <line x1="58" y1="82" x2="742" y2="82" stroke="#D6CBB8" stroke-width="0.75"/>
+
+  <!-- Drafting Grid Panel -->
+  <rect x="58" y="106" width="684" height="364" fill="url(#canvas-grid)" stroke="#D6CBB8" stroke-width="0.75"/>
+
+  <!-- Walnut Fabric Panel Left -->
+  <rect x="92" y="132" width="250" height="312" fill="#5C4332"/>
+  <rect x="102" y="142" width="230" height="292" fill="none" stroke="#AA8552" stroke-width="0.75" opacity="0.6"/>
+
+  <!-- Structured Lapel Architectural Draft -->
+  <g transform="translate(217, 288)" fill="none" stroke="#FAF7F0" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-78,-102 L-30,-118 L0,-104 L30,-118 L78,-102 L84,110 L-84,110 Z" stroke-width="1.8"/>
+    <!-- Peak lapel construction -->
+    <path d="M-30,-118 L-58,-52 L-32,-60 L0,36 L32,-60 L58,-52 L30,-118" stroke-width="1.6"/>
+    <!-- Hand-pad-stitching ticks on lapel -->
+    <path d="M-24,-96 L-18,-92 M-32,-80 L-24,-76 M-40,-64 L-32,-60 M24,-96 L18,-92 M32,-80 L24,-76 M40,-64 L32,-60" stroke="#AA8552" stroke-width="1.2"/>
+    <!-- Chalk basting lines -->
+    <line x1="-68" y1="-12" x2="68" y2="-12" stroke="#AA8552" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="0" y1="-104" x2="0" y2="110" stroke="#FAF7F0" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.65"/>
+  </g>
+
+  <!-- Right Panel: Pattern & Shears Technical Notes -->
+  <g transform="translate(384, 146)">
+    <text x="0" y="16" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="2.8" fill="#AA8552">CONSTRUCTION SPEC</text>
+    <text x="0" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#231F1B">Structured Lapel &amp;</text>
+    <text x="0" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#231F1B">Full-Canvas Tailoring</text>
+    <line x1="0" y1="108" x2="290" y2="108" stroke="#D6CBB8" stroke-width="0.8"/>
+
+    <!-- Minimalist Tailor Shears & Rule -->
+    <g transform="translate(0, 144)" fill="none" stroke="#5C4332" stroke-width="1.5">
+      <circle cx="18" cy="18" r="12"/>
+      <circle cx="18" cy="48" r="10"/>
+      <path d="M29,22 L112,42 M27,44 L112,24"/>
+      <line x1="0" y1="84" x2="290" y2="84" stroke="#AA8552" stroke-width="1"/>
+      <path d="M0,78 L0,90 M48,80 L48,88 M96,78 L96,90 M144,80 L144,88 M192,78 L192,90 M240,80 L240,88 M290,78 L290,90" stroke="#AA8552" stroke-width="1"/>
+    </g>
+
+    <text x="0" y="268" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6E6558" letter-spacing="1.2">HAND-PAD-STITCHED HORSEHAIR CANVAS</text>
+    <text x="0" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#6E6558" letter-spacing="1.2">WALNUT WOOL · IVORY SILK · ANTIQUE BRASS</text>
+  </g>
+
+  <line x1="160" y1="512" x2="640" y2="512" stroke="#D6CBB8" stroke-width="0.75"/>
+  <text x="400" y="538" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10" letter-spacing="3.2" fill="#8A7E6E">ATELIER PLATE · PENDING STUDIO PHOTOGRAPHY</text>
+</svg>

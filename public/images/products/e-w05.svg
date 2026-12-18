@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="E-W05 Noor Formal Anarkali Atelier Plate">
+  <defs>
+    <linearGradient id="bg-ew05" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#F1EADF"/>
+    </linearGradient>
+    <pattern id="champagne-tissue" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#D9C5A3"/>
+      <line x1="0" y1="7" x2="14" y2="7" stroke="#E5D6BA" stroke-width="1"/>
+      <circle cx="7" cy="7" r="1" fill="#AA8552" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg-ew05)"/>
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#D6CBB8" stroke-width="1"/>
+  <rect x="34" y="34" width="532" height="732" fill="none" stroke="#AA8552" stroke-width="0.75" opacity="0.65"/>
+  <path d="M24 44 L44 44 M44 24 L44 44 M556 44 L576 44 M556 24 L556 44 M24 756 L44 756 M44 756 L44 776 M556 756 L576 756 M556 756 L556 776" stroke="#AA8552" stroke-width="1"/>
+
+  <text x="58" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3.5" fill="#6E6558">ELAF COUTURE</text>
+  <text x="542" y="72" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="3" fill="#AA8552">SKU · E-W05</text>
+  <line x1="58" y1="86" x2="542" y2="86" stroke="#D6CBB8" stroke-width="0.75"/>
+
+  <rect x="110" y="128" width="380" height="430" fill="url(#champagne-tissue)"/>
+  <rect x="122" y="140" width="356" height="406" fill="none" stroke="#AA8552" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Flowing Floor-length Anarkali Silhouette -->
+  <g transform="translate(300, 345)" fill="none" stroke="#6B5335" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bodice & Churidar Sleeves -->
+    <path d="M-44,-146 L-76,-132 L-106,-10 L-88,-4 L-52,-98" stroke-width="1.8"/>
+    <path d="M44,-146 L76,-132 L106,-10 L88,-4 L52,-98" stroke-width="1.8"/>
+    <!-- Kali Flared Skirt -->
+    <path d="M-44,-146 L-18,-154 Q0,-136 18,-154 L44,-146 L52,-98 L38,-56 L124,158 Q0,174 -124,158 L-38,-56 L-52,-98 Z" fill="#FAF7F0" fill-opacity="0.55" stroke-width="2"/>
+    <!-- Waistband & Kalis -->
+    <path d="M-38,-56 Q0,-48 38,-56" stroke="#AA8552" stroke-width="1.6"/>
+    <line x1="-22" y1="-53" x2="-74" y2="162" stroke="#AA8552" stroke-width="1" opacity="0.75"/>
+    <line x1="-8" y1="-51" x2="-26" y2="166" stroke="#AA8552" stroke-width="1" opacity="0.75"/>
+    <line x1="8" y1="-51" x2="26" y2="166" stroke="#AA8552" stroke-width="1" opacity="0.75"/>
+    <line x1="22" y1="-53" x2="74" y2="162" stroke="#AA8552" stroke-width="1" opacity="0.75"/>
+    <!-- Hem zardozi border -->
+    <path d="M-116,144 Q0,158 116,144" stroke="#AA8552" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+
+  <g transform="translate(284, 594)">
+    <circle cx="0" cy="0" r="11" fill="#D9C5A3" stroke="#AA8552" stroke-width="1"/>
+    <circle cx="32" cy="0" r="11" fill="#AA8552" stroke="#6B5335" stroke-width="1"/>
+  </g>
+
+  <text x="300" y="646" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#231F1B" letter-spacing="0.5">Noor Formal Anarkali</text>
+  <text x="300" y="676" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#6E6558" letter-spacing="1.8">CHAMPAGNE TISSUE · ANTIQUE GOLD ZARDOZI</text>
+
+  <line x1="120" y1="712" x2="480" y2="712" stroke="#D6CBB8" stroke-width="0.75"/>
+  <text x="300" y="738" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10" letter-spacing="3.2" fill="#8A7E6E">ATELIER PLATE · PENDING STUDIO PHOTOGRAPHY</text>
+</svg>
