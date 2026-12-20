@@ -177,7 +177,7 @@ export const PRODUCTS: Product[] = [
       'Stone Khaki:XL': 0,
       'Stone Khaki:XXL': 0,
     }),
-    image: '/images/products/k-m04.svg',
+    image: '/images/products/k-m04.jpg',
     detailCropFocus: '50% 40%',
     constructionNotes: [
       'Unlined back with butterfly yoke for Pakistani climate comfort',
@@ -558,7 +558,7 @@ export const PRODUCTS: Product[] = [
       'Marigold:XXL': 0,
       'Marigold:XL': 1,
     }),
-    image: '/images/products/e-w04.svg',
+    image: '/images/products/e-w04.jpg',
     detailCropFocus: '50% 40%',
     constructionNotes: [
       'Hand-finished gotta kinari edging',
@@ -752,7 +752,7 @@ export const PRODUCTS: Product[] = [
       'Deep Wine:XS': 1,
       'Forest:XXL': 0,
     }),
-    image: '/images/products/e-w09.svg',
+    image: '/images/products/e-w09.jpg',
     detailCropFocus: '50% 34%',
     constructionNotes: [
       'Hand-worked antique tilla and sequin borders',
@@ -791,7 +791,7 @@ export const PRODUCTS: Product[] = [
       'Apricot Peach:XXL': 0,
       'Champagne:XS': 0,
     }),
-    image: '/images/products/e-w10.svg',
+    image: '/images/products/e-w10.jpg',
     detailCropFocus: '50% 36%',
     constructionNotes: [
       'Boned internal bodice support',

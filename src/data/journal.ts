@@ -39,7 +39,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     publishedDate: 'December 2026',
     excerpt:
       'Why a 40-inch chest measurement never translates to a 40-inch sherwani—and how Custom Studio calculates breathing room.',
-    heroImage: '/images/craft-tailoring.svg',
+    heroImage: '/images/craft-tailoring.jpg',
     heroAlt:
       'Architectural tailoring plate illustrating shoulder slope, chest ease, and lapel balance',
     body: [

@@ -364,7 +364,7 @@ export const HomePage: React.FC = () => {
           <article className="border border-[var(--hairline)] editorial-frame bg-[var(--ivory)] flex flex-col">
             <div className="aspect-[4/3] bg-[var(--parchment)]/60 hairline-b p-4">
               <img
-                src="/images/craft-tailoring.svg"
+                src="/images/craft-tailoring.jpg"
                 alt="Architectural shoulder and chest canvas tailoring plate"
                 className="w-full h-full object-contain"
               />
