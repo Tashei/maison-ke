@@ -58,7 +58,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     publishedDate: 'December 2026',
     excerpt:
       'Practical preservation habits for handloom raw silk, silk velvet, metallic dabka, and wool-blend tailoring between celebrations.',
-    heroImage: '/images/craft-embroidery.svg',
+    heroImage: '/images/craft-embroidery.jpg',
     heroAlt:
       'Atelier embroidery plate detailing metallic zardozi, resham threadwork, and weave preservation',
     body: [

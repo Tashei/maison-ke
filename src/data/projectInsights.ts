@@ -611,12 +611,12 @@ export const IMAGE_ASSET_MANIFEST: ImageAssetRecord[] = [
   { path: '/images/products/e-w07.jpg', assetType: 'Nano Banana (.jpg)', usage: 'E-W07 Ivory Everyday Pret', status: 'Active in public/images/' },
   { path: '/images/products/e-w09.jpg', assetType: 'Nano Banana (.jpg)', usage: 'E-W09 Wine Velvet Formal', status: 'Active in public/images/' },
   { path: '/images/products/e-w10.jpg', assetType: 'Nano Banana (.jpg)', usage: 'E-W10 Peach Engagement Gown', status: 'Active in public/images/' },
-  // 7 Editorial .svg atelier plates (pending studio photography / Nano Banana capacity)
-  { path: '/images/products/k-m05.svg', assetType: 'Editorial Atelier Plate (.svg)', usage: 'K-M05 Cream Pleated Trouser plate', status: 'Active in public/images/' },
-  { path: '/images/products/k-m09.svg', assetType: 'Editorial Atelier Plate (.svg)', usage: 'K-M09 Burgundy Cuban Shirt plate', status: 'Active in public/images/' },
-  { path: '/images/products/k-m10.svg', assetType: 'Editorial Atelier Plate (.svg)', usage: 'K-M10 Onyx Occasion Suit plate', status: 'Active in public/images/' },
-  { path: '/images/products/e-w05.svg', assetType: 'Editorial Atelier Plate (.svg)', usage: 'E-W05 Noor Formal Anarkali plate', status: 'Active in public/images/' },
-  { path: '/images/products/e-w08.svg', assetType: 'Editorial Atelier Plate (.svg)', usage: 'E-W08 Teal Occasion Co-ord plate', status: 'Active in public/images/' },
-  { path: '/images/craft-embroidery.svg', assetType: 'Editorial Atelier Plate (.svg)', usage: 'Zardozi & resham embroidery plate', status: 'Active in public/images/' },
-  { path: '/images/craft-studio.svg', assetType: 'Editorial Atelier Plate (.svg)', usage: 'Custom Studio atelier plate', status: 'Active in public/images/' },
+  // Remaining 7 Nano Banana generated .jpgs (26/26 complete)
+  { path: '/images/products/k-m05.jpg', assetType: 'Nano Banana (.jpg)', usage: 'K-M05 Cream Pleated Trouser', status: 'Active in public/images/' },
+  { path: '/images/products/k-m09.jpg', assetType: 'Nano Banana (.jpg)', usage: 'K-M09 Burgundy Cuban Shirt', status: 'Active in public/images/' },
+  { path: '/images/products/k-m10.jpg', assetType: 'Nano Banana (.jpg)', usage: 'K-M10 Onyx Occasion Suit', status: 'Active in public/images/' },
+  { path: '/images/products/e-w05.jpg', assetType: 'Nano Banana (.jpg)', usage: 'E-W05 Noor Formal Anarkali', status: 'Active in public/images/' },
+  { path: '/images/products/e-w08.jpg', assetType: 'Nano Banana (.jpg)', usage: 'E-W08 Teal Occasion Co-ord', status: 'Active in public/images/' },
+  { path: '/images/craft-embroidery.jpg', assetType: 'Nano Banana (.jpg)', usage: 'Zardozi & resham hand-embroidery macro', status: 'Active in public/images/' },
+  { path: '/images/craft-studio.jpg', assetType: 'Nano Banana (.jpg)', usage: 'Custom Studio swatches & measuring table', status: 'Active in public/images/' },
 ];

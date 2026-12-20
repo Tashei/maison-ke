@@ -1151,15 +1151,15 @@ export const ProjectInsightsPage: React.FC = () => {
                     Image Asset Manifest (26 Verified Assets)
                   </h2>
                   <p className="text-sm text-[var(--ink-muted)] mt-1">
-                    14 Nano Banana generated <code className="text-xs">.jpg</code> photographs + 12 labelled editorial <code className="text-xs">.svg</code> atelier plates ready for studio replacement.
+                    All 26 visuals are original Nano Banana generated <code className="text-xs">.jpg</code> editorial photographs (3 heroes, 20 products, and 3 atelier/craftsmanship plates).
                   </p>
                 </div>
                 <div className="flex gap-2">
                   {(
                     [
                       { id: 'all', label: 'All (26)' },
-                      { id: 'jpg', label: 'Nano Banana .jpg (14)' },
-                      { id: 'svg', label: 'Atelier Plates .svg (12)' },
+                      { id: 'jpg', label: 'Nano Banana .jpg (26)' },
+                      { id: 'svg', label: 'Atelier Plates .svg (0)' },
                     ] as const
                   ).map((f) => (
                     <button

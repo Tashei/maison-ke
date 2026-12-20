@@ -215,7 +215,7 @@ export const PRODUCTS: Product[] = [
       'Warm Cream:XS': 3,
       'Charcoal:XXL': 1,
     }),
-    image: '/images/products/k-m05.svg',
+    image: '/images/products/k-m05.jpg',
     detailCropFocus: '50% 45%',
     constructionNotes: [
       'Extended tab closure with internal French bearer button',
@@ -367,7 +367,7 @@ export const PRODUCTS: Product[] = [
       'Deep Burgundy:XXL': 2,
       'Ivory:XS': 0,
     }),
-    image: '/images/products/k-m09.svg',
+    image: '/images/products/k-m09.jpg',
     detailCropFocus: '50% 34%',
     constructionNotes: [
       'One-piece camp collar',
@@ -404,7 +404,7 @@ export const PRODUCTS: Product[] = [
       'Onyx Black:XS': 1,
       'Midnight Navy:XXL': 0,
     }),
-    image: '/images/products/k-m10.svg',
+    image: '/images/products/k-m10.jpg',
     detailCropFocus: '50% 32%',
     constructionNotes: [
       'Full canvas chest structure',
@@ -597,7 +597,7 @@ export const PRODUCTS: Product[] = [
       'Champagne Ivory:XXL': 0,
       'Muted Sage:XS': 0,
     }),
-    image: '/images/products/e-w05.svg',
+    image: '/images/products/e-w05.jpg',
     detailCropFocus: '50% 35%',
     constructionNotes: [
       'Hand-finished rolled hem and silk-piped neckline',
@@ -713,7 +713,7 @@ export const PRODUCTS: Product[] = [
       'Midnight:XL': 0,
       'Midnight:XXL': 0,
     }),
-    image: '/images/products/e-w08.svg',
+    image: '/images/products/e-w08.jpg',
     detailCropFocus: '50% 36%',
     constructionNotes: [
       'Concealed side zipper for clean front line',

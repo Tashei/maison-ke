@@ -245,7 +245,7 @@ export const HomePage: React.FC = () => {
             <div className="lg:col-span-5">
               <div className="aspect-[4/5] bg-[var(--ivory)] hairline-all editorial-frame overflow-hidden p-4">
                 <img
-                  src="/images/craft-studio.svg"
+                  src="/images/craft-studio.jpg"
                   alt="Maison K&E Custom Studio atelier measurement and fabric specification plate"
                   className="w-full h-full object-contain"
                 />
@@ -342,7 +342,7 @@ export const HomePage: React.FC = () => {
           <article className="border border-[var(--hairline)] editorial-frame bg-[var(--ivory)] flex flex-col">
             <div className="aspect-[4/3] bg-[var(--parchment)]/60 hairline-b p-4">
               <img
-                src="/images/craft-embroidery.svg"
+                src="/images/craft-embroidery.jpg"
                 alt="Hand-worked zardozi and resham embroidery atelier plate"
                 className="w-full h-full object-contain"
               />
@@ -386,7 +386,7 @@ export const HomePage: React.FC = () => {
           <article className="border border-[var(--hairline)] editorial-frame bg-[var(--ivory)] flex flex-col">
             <div className="aspect-[4/3] bg-[var(--parchment)]/60 hairline-b p-4">
               <img
-                src="/images/craft-studio.svg"
+                src="/images/craft-studio.jpg"
                 alt="Made-to-order measurement and quality review plate"
                 className="w-full h-full object-contain"
               />
